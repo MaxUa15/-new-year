@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Black Friday | Winter Edition</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://lystivki.com.ua/wp-content/uploads/2025/09/9.jpg"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <div class="logo">❄ LOGO</div>
+      <nav>
+        <ul class="nav">
+          <li><a href="#" class="active">Home</a></li>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Live Class</a></li>
+          <li><a href="#">Contact Us</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="hero">
+      <div class="hero-text">
+        <h1>HAPPY NEW YEAR</h1>
+        <h2>MERRY CHRISTMAS</h2>
+        <h3>NEW 2026</h3>
+
+        <button class="btn">Shop Now</button>
+      </div>
+
+      <div class="hero-image">
+        <img
+          src="https://lystivki.com.ua/wp-content/uploads/2025/09/9.jpg"
+          alt="Winter Fashion Friends"
+        />
+      </div>
+    </main>
+
+    <footer>
+      <div class="footer-box">
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing</p>
+        <div class="socials">
+          <a href="#"
+            ><img
+              src="https://cdn-icons-png.flaticon.com/512/1384/1384063.png"
+              alt="Instagram"
+          /></a>
+          <a href="#"
+            ><img
+              src="https://cdn-icons-png.flaticon.com/512/1384/1384053.png"
+              alt="Facebook"
+          /></a>
+          <a href="#"
+            ><img
+              src="https://cdn-icons-png.flaticon.com/512/733/733635.png"
+              alt="Twitter"
+          /></a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(to bottom, #ab1212, #2bb60c);
+  color: #222;
+  overflow-x: hidden;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 80px;
+  background: rgb(102, 191, 214);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 0 20px rgba(173, 216, 230, 0.4);
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 20px;
+  color: #0077cc;
+}
+
+.nav {
+  list-style: none;
+  display: flex;
+  gap: 35px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav a {
+  text-decoration: none;
+  font-weight: 600;
+  color: #004d80;
+  transition: 0.3s;
+}
+
+.nav a:hover,
+.nav a.active {
+  color: #101fc4;
+  text-shadow: 0 0 10px rgba(50, 81, 148, 0.6);
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px 100px;
+  flex-wrap: wrap;
+  background-image: url("https://www.transparenttextures.com/patterns/snow.png");
+  background-size: cover;
+}
+
+.hero-text {
+  max-width: 500px;
+}
+
+.hero-text h1 {
+  font-size: 56px;
+  margin: 0;
+  color: #003366;
+}
+
+.hero-text h2 {
+  font-size: 40px;
+  color: #ff3366;
+  margin-top: -10px;
+}
+
+.hero-text h3 {
+  font-size: 20px;
+  font-weight: 500;
+  margin-top: 5px;
+  color: #004466;
+}
+
+.hero-text p {
+  margin: 25px 0;
+  color: #333;
+  line-height: 1.6;
+}
+
+.btn {
+  background: linear-gradient(90deg, #02a905, #ff0066);
+  border: none;
+  color: white;
+  padding: 14px 35px;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 0 20px rgba(140, 255, 0, 0.5);
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(255, 0, 0, 0.7);
+}
+
+.hero-image img {
+  width: 420px;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(0, 153, 255, 0.4);
+  border: 4px solid #fff;
+}
+
+footer {
+  background: linear-gradient(to right, #ff0000, #09ff00);
+  text-align: center;
+  padding: 25px;
+  border-top: 2px solid #0dff00;
+}
+
+.footer-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.socials a img {
+  width: 30px;
+  margin: 0 10px;
+  transition: 0.3s;
+}
+
+.socials a img:hover {
+  transform: scale(1.2);
+  filter: drop-shadow(0 0 8px #ff0d00);
+}
+
+body::before {
+  content: "❅ ❆ ❅ ❄ ❆ ❅ ❄";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  color: #b4e9aded;
+  font-size: 24px;
+  animation: rgb(215, 17, 14) 12s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes snow {
+  0% {
+    transform: translateY(-10%);
+  }
+  100% {
+    transform: translateY(110%);
+  }
+}
+
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 20px;
+  }
+
+  .hero-image img {
+    width: 80%;
+    margin-top: 20px;
+  }
+
+  .header {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
